@@ -1,7 +1,7 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:7C3AED,50:EC4899,100:22D3EE&text=Madu%20Viana&fontColor=ffffff&fontSize=64&fontAlignY=36&desc=Full%20Stack%20Developer%20%E2%80%A2%20Gamer%20%E2%80%A2%20Jedi&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Madu Viana" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:7C3AED,50:EC4899,100:22D3EE&text=Madu%20Viana&fontColor=ffffff&fontSize=64&fontAlignY=36&desc=Full%20Stack%20Developer%20%E2%80%A2%20Gamer&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Madu Viana" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=15&duration=2800&pause=900&color=EC4899&center=true&vCenter=true&width=640&height=50&lines=%3E+PLAYER+1+CONECTADA...;FULL+STACK+DEVELOPER;JAVA+%E2%80%A2+SPRING+BOOT+%E2%80%A2+KAFKA;MAY+THE+FORCE+BE+WITH+YOU;INSERT+COIN+TO+CONTINUE_" alt="Typing SVG" />
