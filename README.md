@@ -149,7 +149,7 @@ public class Madu extends Developer implements Gamer {
 ## 📊 Status do personagem
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=maduafk&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0d1117&title_color=EC4899&icon_color=A855F7&text_color=C9D1D9&border_color=A855F7&border_radius=10" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=maduafk&show_icons=true&rank_icon=github&bg_color=0d1117&title_color=EC4899&icon_color=A855F7&text_color=C9D1D9&border_color=A855F7&border_radius=10" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maduafk&layout=compact&langs_count=8&bg_color=0d1117&title_color=EC4899&text_color=C9D1D9&border_color=A855F7&border_radius=10" alt="Top languages" />
   <br />
   <img src="https://streak-stats.demolab.com?user=maduafk&background=0D1117&border=A855F7&ring=A855F7&fire=EC4899&currStrNum=EC4899&currStrLabel=EC4899&sideNums=C9D1D9&sideLabels=A855F7&dates=8B949E&stroke=30363D&border_radius=10" alt="GitHub streak" />
